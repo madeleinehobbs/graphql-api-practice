@@ -1,0 +1,6 @@
+directive @auth on FIELD_DEFINITION
+type Query {
+  me: User @auth
+  publicInfo: String
+}
+type User { id: ID!, name: String! }
